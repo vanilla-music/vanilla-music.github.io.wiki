@@ -27,3 +27,19 @@ You must go to Settings>Media Library, then press "Edit" in the Indexed Director
 
 You can hide tracks from Vanilla Music Player by excluding folders that contain them from the scanner. You can also create a .nomedia file inside those folders to avoid the scan, but it will apply to any music player on your device.
 
+## Playlists management
+
+* ****How to import playlists ?****
+
+Vanilla Music player automatically import playlists from Android media library. If you want to add playlists files (like m3u) to Vanilla's internal library, you should first import them into the system library.
+
+* ****How to export playlists ?****
+
+Playlist export isn't supported.
+
+* ****How to add new created system playlists to Vanilla****
+
+To add new playlists from the system library, make sure to do a rescan of your library and check 'Flush media database' in Settings>Media Library.
+
+_Note : You can also create playlists with Vanilla, but you should be aware that they can't be saved and can be lost if you uninstall the app or clear data._
+_The safest way to manage playlists is to create them in the system library (it can be done with a stock music player or some apps) so that they can be imported by Vanilla and exported to a file with an external app._
