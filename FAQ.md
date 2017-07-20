@@ -1,5 +1,14 @@
+**Index** :
+
+> [Tags, track details](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/_edit#tags-track-details)
+
+> [Media library, media scanner, missing tracks](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/_edit#media-library-media-scanner-missing-tracks)
+
+> [Playlists management](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/_edit#playlists-management)
+
 
 ***
+
 ## Tags, track details
 
 * ****How to display track tags ?****
@@ -21,7 +30,11 @@ When it is installed, longpress any song in "Tracks" tab, then press __Plugins__
 * ****Why some music files are missing from Vanilla when they are present on my SD Card/Internal Memory ?****
 
 The media scanner of Vanilla only handles "Included" folders. 
-You must go to Settings>Media Library, then press "Edit" in the Indexed Directories section and include every folders that contain the tracks you want to be displayed in the app (by long-pressing them). You just have to start a new scan afterward
+You must go to Settings>Media Library, then press "Edit" in the Indexed Directories section and include every folders that contain the tracks you want to be displayed in the app (by long-pressing them). You just have to start a new scan afterward.
+
+* ****How to add recently copied tracks to Vanilla ?****
+
+In theory, as long as new files are copied into indexed folders, Vanilla should add them automatically to its library. If for whatever reason it's not the case, just refresh manually the library in Settings>Media library by scanning the full filesystem (no need to flush the database).
 
 * ****How to hide tracks ?****
 
