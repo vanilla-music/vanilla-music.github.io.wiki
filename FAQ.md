@@ -1,6 +1,6 @@
 **Index** :
 
-> [Tags, track details](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/_edit#tags-track-details)
+[Tags, track details](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/_edit#tags-track-details)
 
 > [Media library, media scanner, missing tracks](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/_edit#media-library-media-scanner-missing-tracks)
 
