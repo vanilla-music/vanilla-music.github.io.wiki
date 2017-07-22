@@ -1,6 +1,6 @@
 **Index** :
 
-> [Tags, track details](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#tags-track-details)
+> [Tags, cover art, track details](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#tags-track-details)
 
 > [Media library, media scanner, missing tracks](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#media-library-media-scanner-missing-tracks)
 
@@ -9,7 +9,7 @@
 
 ***
 
-## Tags, track details
+## Tags, cover art, track details
 
 * ****How to display track tags ?****
 
@@ -24,6 +24,12 @@ If you can't see any ID3 tags for files excluded from the media scanner, it is l
 There is a plugin available for Vanilla to edit tags, you can download it either on the playstore (https://play.google.com/store/apps/details?id=com.kanedias.vanilla.audiotag) or on F-Droid (https://f-droid.org/app/com.kanedias.vanilla.audiotag).
 
 When it is installed, longpress any song in "Tracks" tab, then press __Plugins__ and __Tag Editor__.
+
+* ****Why do tracks with no album tag share the same random cover  ?****
+
+Vanilla music player put a single cover art in cache per album.  In other words if you have multiple tracks without album tag, this group of tracks will display a cover taken from one of the tracks if it exists.
+You can improve that by doing a re-scan of your library with the box "Group albums by folder" checked (Settings>Media library). Thus,  untagged files in different folders will not share the same cover art.
+Otherwise, you can tag those tracks.
 
 ## Media library, media scanner, missing tracks
 
