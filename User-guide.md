@@ -1,3 +1,32 @@
+# 1. Settings
+
+## Audio
+
+## Playback screen
+
+## Library screen
+
+## Notifications
+
+## Accelerometer shake
+
+## Cover art
+
+## Miscellaneous features
+
+## Media Library
+
+* #### Group albums by folder
+If that box is checked during a library scan, tracks with the same album name will be separated in different albums according to the folders they are located in, and each album will have the exact same name. 
+For example : if 10 tracks have the album tag "Sky", and 3 tracks are located in "Songs" folder while 7 tracks are located in "MP3" folder, then Vanilla will show two albums named "Sky", one with 3 tracks, the other with 7 tracks.
+
+
+
+## About
+
+
+# 2. Tips and tricks
+
 ## Long press
 
 * #### Shuffle and Random buttons
