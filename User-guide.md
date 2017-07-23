@@ -12,6 +12,12 @@
 
 ## Cover art
 
+* #### Load artwork from Android
+
+The default Android media library automatically import embedded cover art from audio files
+(generally saved in /Android/data/com.android.providers.media/albumthumbs/).
+Vanilla can load these images from the system library. Check this box if you want to display album art which come from the file.
+
 ## Miscellaneous features
 
 ## Media Library
