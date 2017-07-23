@@ -1,52 +1,64 @@
-# 1. Settings
+**Index** :
 
-## Audio
+> [Tags, cover art, track details](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#tags-track-details)
 
-## Playback screen
+> [Media library, media scanner, missing tracks](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#media-library-media-scanner-missing-tracks)
 
-## Library screen
-
-## Notifications
-
-## Accelerometer shake
-
-## Cover art
-
-* #### Load artwork from Android
-
-The default Android media library automatically import embedded cover art from audio files
-(generally saved in /Android/data/com.android.providers.media/albumthumbs/).
-Vanilla can load these images from the system library. Check this box if you want to display album art which come from the file.
-
-## Miscellaneous features
-
-## Media Library
-
-* #### Group albums by folder
-If that box is checked during a library scan, tracks with the same album name will be separated in different albums according to the folders they are located in, and each album will have the exact same name. 
-For example : if 10 tracks have the album tag "Sky", and 3 tracks are located in "Songs" folder while 7 tracks are located in "MP3" folder, then Vanilla will show two albums named "Sky", one with 3 tracks, the other with 7 tracks.
+> [Playlists management](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#playlists-management)
 
 
+***
 
-## About
+## Tags, cover art, track details
 
+* ****How to display track tags ?****
 
-# 2. Tips and tricks
+First make sure that your file infos are set to "fixed at top" (Playback Screen > Display mode). Then you just have to long-press the area above the seekbar (Title/Artist/Album) to show tags and others details.
 
-## Long press
+* ****My non-indexed songs have no ID3 tags displayed****
 
-* #### Shuffle and Random buttons
+If you can't see any ID3 tags for files excluded from the media scanner, it is likely that the encoding of your tags is involved. Make sure to convert your tags to unicode (UTF) if they are encoded in ISO-8859-1 with an appropriate software.
 
-Rather than pressing continuously those buttons to change Shuffle and Random modes without necessarily knowing the signification of the icons, you can long press each icon to quickly choose a specific mode :
+* ****How to edit tags****
 
-![screenshot_2017-07-20-13-35-18](https://user-images.githubusercontent.com/19387072/28415854-d6d77fde-6d51-11e7-84b5-1d28ad1ede2c.png)
-![screenshot_2017-07-20-13-35-30](https://user-images.githubusercontent.com/19387072/28415855-d6d818cc-6d51-11e7-820c-70a3306b4b35.png)
+There is a plugin available for Vanilla to edit tags, you can download it either on the playstore (https://play.google.com/store/apps/details?id=com.kanedias.vanilla.audiotag) or on F-Droid (https://f-droid.org/app/com.kanedias.vanilla.audiotag).
 
-* #### Play all
+When it is installed, longpress any song in "Tracks" tab, then press __Plugins__ and __Tag Editor__.
 
-Long pressing Play all button may be useful to do a batch-add of tracks to queue or to playlist. You can do it in any tab (Tracks, Files, Albums..) and it can be coupled with filters --> ![screenshot_2017-07-20-14-26-40](https://user-images.githubusercontent.com/19387072/28417506-a9973f80-6d58-11e7-88a4-1c648fd00bcf.png)
+* ****Why do tracks with no album tag share the same random cover  ?****
 
+Vanilla music player put a single cover art in cache per album.  In other words if you have multiple tracks without album tag, this group of tracks will display a cover taken from one of the tracks if it exists.
+You can improve that by doing a re-scan of your library with the box "Group albums by folder" checked (Settings>Media library). Thus,  untagged files in different folders will not share the same cover art.
+Otherwise, you can tag those tracks.
 
+## Media library, media scanner, missing tracks
 
-![screenshot_2017-07-20-13-20-16](https://user-images.githubusercontent.com/19387072/28416701-65344e12-6d55-11e7-914d-1b7ef238568a.png)
-![screenshot_2017-07-20-13-20-37](https://user-images.githubusercontent.com/19387072/28416700-6533244c-6d55-11e7-97c3-25d5b0bfdc34.png)
+* ****Why some music files are missing from Vanilla when they are present on my SD Card/Internal Memory ?****
+
+The media scanner of Vanilla only handles "Included" folders. 
+You must go to Settings>Media Library, then press "Edit" in the Indexed Directories section and include every folders that contain the tracks you want to be displayed in the app (by long-pressing them). You just have to start a new scan afterward.
+
+* ****How to add recently copied tracks to Vanilla ?****
+
+In theory, as long as new files are copied into indexed folders, Vanilla should add them automatically to its library. If for whatever reason it's not the case, just refresh manually the library in Settings>Media library by scanning the full filesystem (no need to flush the database).
+
+* ****How to hide tracks ?****
+
+You can hide tracks from Vanilla Music Player by excluding folders that contain them from the scanner. You can also create a .nomedia file inside those folders to avoid the scan, but it will apply to any music player on your device.
+
+## Playlists management
+
+* ****How to import playlists ?****
+
+Vanilla Music player automatically import playlists from Android media library. If you want to add playlists files (like m3u) to Vanilla's internal library, you should first import them into the system library.
+
+* ****How to export playlists ?****
+
+Playlist export isn't supported.
+
+* ****How to add new created system playlists to Vanilla****
+
+To add new playlists from the system library, make sure to do a rescan of your library and check 'Flush media database' in Settings>Media Library.
+
+_Note : You can also create playlists with Vanilla, but you should be aware that they can't be saved and can be lost if you uninstall the app or clear data._
+_The safest way to manage playlists is to create them in the system library (it can be done with a stock music player or some apps) so that they can be imported by Vanilla and exported to a file with an external app._
