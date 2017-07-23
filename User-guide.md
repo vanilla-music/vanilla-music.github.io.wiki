@@ -35,6 +35,11 @@ It can help when Android's internal library don't update itself until a restart 
 
 Please note that whether the box is checked or not, only the indexed folders will be scanned.
 
+* #### Flush media database
+
+This will delete all entries from the internal database and recreate a fresh database.
+
+
 ## About
 
 
