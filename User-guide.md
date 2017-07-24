@@ -1,3 +1,9 @@
+Index :
+1. [Settings](#1-settings)
+2. [Tips and Tricks](#2-tips-and-tricks)
+***
+
+
 > # 1. Settings
 
 ### Audio
