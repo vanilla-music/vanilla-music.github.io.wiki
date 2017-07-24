@@ -62,3 +62,7 @@ To add new playlists from the system library, make sure to do a rescan of your l
 
 _Note : You can also create playlists with Vanilla, but you should be aware that they can't be saved and can be lost if you uninstall the app or clear data._
 _The safest way to manage playlists is to create them in the system library (it can be done with a stock music player or some apps) so that they can be imported by Vanilla and exported to a file with an external app._
+
+* ****Why does my playlists keep disappearing ?****
+
+The deletion of the entries inside playlists can happens when SD Card is unmounted while the device is turned on. Make sure to turn it off before removing your SD Card. Among your playlists, you can only restore system playlists by deleting your empty playlists and re-scan your library with "Flush media database" option activated. Vanilla's internal playlists can't be restored.
