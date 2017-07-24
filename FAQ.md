@@ -13,7 +13,7 @@
 
 * ****How to display track tags ?****
 
-First make sure that your file infos are set to "fixed at top" (Playback Screen > Display mode). Then you just have to long-press the area above the progress bar (Title/Artist/Album) to show tags and others details.
+First, make sure that file info is set to _fixed at top_ (Playback Screen > Display mode). Then you just have to long-press the area above the progress bar (Title/Artist/Album) to show tags and others details.
 
 * ****My non-indexed songs have no ID3 tags displayed****
 
@@ -23,7 +23,7 @@ If you can't see any ID3 tags for files excluded from the media scanner, it is l
 
 There is a plugin available for Vanilla to edit tags, you can download it either on the playstore (https://play.google.com/store/apps/details?id=com.kanedias.vanilla.audiotag) or on F-Droid (https://f-droid.org/app/com.kanedias.vanilla.audiotag).
 
-When it is installed, longpress any song in "Tracks" tab, then press __Plugins__ and __Tag Editor__.
+When it is installed, longpress any song in Tracks tab, then press __Plugins__ and __Tag Editor__.
 
 * ****Why do tracks with no album tag share the same random cover  ?****
 
