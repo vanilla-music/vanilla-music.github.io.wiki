@@ -72,3 +72,10 @@ When you are in library screen, slide a little bit the now playing bar up to sho
 When your are in Playback screen, you can also show queue quickly by sliding controls up :
 
 ![2](https://user-images.githubusercontent.com/19387072/28533813-c9755ee2-709e-11e7-81ce-7d9d1b2b72ac.jpg)
+
+* #### Quickly removing tracks from queue or playlist
+
+To remove a track from the queue without long pressing it, just slide left on the move grabber located at right.
+You can also perform this in a playlist while editing it.
+
+![movegrabberdelete](https://user-images.githubusercontent.com/19387072/28535985-9437c140-70a6-11e7-9830-3af085812a05.jpg)
