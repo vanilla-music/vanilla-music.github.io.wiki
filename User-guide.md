@@ -69,7 +69,7 @@ When you are in library screen, slide a little bit the now playing bar up to sho
 
 ![1](https://user-images.githubusercontent.com/19387072/28533812-c9453e38-709e-11e7-9563-b02bc71a1e0c.jpg)
 
-When your are in Playback screen, you can also show queue quickly by sliding controls up :
+When your are in Playback screen (now playing), you can also show queue quickly by sliding controls up :
 
 ![2](https://user-images.githubusercontent.com/19387072/28533813-c9755ee2-709e-11e7-81ce-7d9d1b2b72ac.jpg)
 
