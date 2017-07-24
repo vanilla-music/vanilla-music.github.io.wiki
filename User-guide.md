@@ -1,4 +1,4 @@
-# 1. Settings
+> # 1. Settings
 
 ### Audio
 
@@ -47,7 +47,7 @@ Note : interrupting the scan by canceling it while this option is activated will
 
 if you encounter any problem with Vanilla music player, you can connect to Github and create an issue. To avoid duplicate issues, we highly recommend you to check the FAQ and existing issues (open and closed) first.
 
-# 2. Tips and tricks
+> # 2. Tips and tricks
 
 * #### Long pressing Shuffle and Random buttons
 
