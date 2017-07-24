@@ -69,6 +69,6 @@ The deletion of entries inside playlists can happens when SD Card is unmounted w
 
 Among your playlists, you can only restore system playlists by deleting your empty playlists and re-scan your library with "Flush media database" option activated. 
 
-If you have too much playlists to delete and your device is rooted you can go to **root/data/data/ch.blinkenlights.android.vanilla/databases/** and delete media-library.db file before flushing the database in Vanilla, every playlists will then reappear.
+If you have too much playlists to delete and your device is rooted you can go to **root/data/data/ch.blinkenlights.android.vanilla/databases/** and delete _media-library.db_ file before flushing the database in Vanilla, every playlists will then reappear.
 
 Please note that Vanilla's internal playlists can't be restored.
