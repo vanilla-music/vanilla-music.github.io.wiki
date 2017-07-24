@@ -1,10 +1,10 @@
 **Index** :
 
-> [Tags, cover art, track details](#tags-track-details)
+[Tags, cover art, track details](#tags-track-details)
 
-> [Media library, media scanner, missing tracks](#media-library-media-scanner-missing-tracks)
+[Media library, media scanner, missing tracks](#media-library-media-scanner-missing-tracks)
 
-> [Playlists management](#playlists-management)
+[Playlists management](#playlists-management)
 
 
 
