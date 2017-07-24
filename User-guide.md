@@ -53,12 +53,22 @@ if you encounter any problem with Vanilla music player, you can connect to Githu
 
 Rather than pressing continuously those buttons to change Shuffle and Random modes without necessarily knowing the signification of the icons, you can long press each icon to quickly choose a specific mode :
 
-![screenshot_2017-07-20-13-35-18](https://user-images.githubusercontent.com/19387072/28415854-d6d77fde-6d51-11e7-84b5-1d28ad1ede2c.png)
-![screenshot_2017-07-20-13-35-30](https://user-images.githubusercontent.com/19387072/28415855-d6d818cc-6d51-11e7-820c-70a3306b4b35.png)
+![1](https://user-images.githubusercontent.com/19387072/28534335-a1f20814-70a0-11e7-81c7-688826d664d3.jpg)
+![2](https://user-images.githubusercontent.com/19387072/28534334-a1d6ce1e-70a0-11e7-995c-ac0d1fb34a4e.jpg)
+
 
 * #### Long pressing Play all
 
 Long pressing Play all button may be useful to do a batch-add of tracks to queue or to playlist. You can do it in any tab (Tracks, Files, Albums..) and it can be coupled with filters --> ![screenshot_2017-07-20-14-26-40](https://user-images.githubusercontent.com/19387072/28417506-a9973f80-6d58-11e7-88a4-1c648fd00bcf.png)
 
-![screenshot_2017-07-20-13-20-16](https://user-images.githubusercontent.com/19387072/28416701-65344e12-6d55-11e7-914d-1b7ef238568a.png)
-![screenshot_2017-07-20-13-20-37](https://user-images.githubusercontent.com/19387072/28416700-6533244c-6d55-11e7-97c3-25d5b0bfdc34.png)
+![28416701-65344e12-6d55-11e7-914d-1b7ef238568a](https://user-images.githubusercontent.com/19387072/28533897-0bce9c22-709f-11e7-8c5f-5a56af32e806.jpg)
+
+* #### Sliding queue and controls
+
+When you are in library screen, slide a little bit the now playing bar up to show controls, and slide it more to show the entire queue :
+
+![1](https://user-images.githubusercontent.com/19387072/28533812-c9453e38-709e-11e7-9563-b02bc71a1e0c.jpg)
+
+When your are in Playback screen, you can also show queue quickly by sliding controls up :
+
+![2](https://user-images.githubusercontent.com/19387072/28533813-c9755ee2-709e-11e7-81ce-7d9d1b2b72ac.jpg)
