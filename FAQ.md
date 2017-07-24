@@ -65,4 +65,4 @@ _The safest way to manage playlists is to create them in the system library (it 
 
 * ****Why does my playlists keep disappearing ?****
 
-The deletion of the entries inside playlists can happens when SD Card is unmounted while the device is turned on. Make sure to turn it off before removing your SD Card. Among your playlists, you can only restore system playlists by deleting your empty playlists and re-scan your library with "Flush media database" option activated. Vanilla's internal playlists can't be restored.
+The deletion of entries inside playlists can happens when SD Card is unmounted while the device is turned on. Make sure to turn it off before removing your SD Card. Among your playlists, you can only restore system playlists by deleting your empty playlists and re-scan your library with "Flush media database" option activated. Vanilla's internal playlists can't be restored.
