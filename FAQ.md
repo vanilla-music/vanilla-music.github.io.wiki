@@ -13,7 +13,7 @@
 
 * ****How to display track tags ?****
 
-First make sure that your file infos are set to "fixed at top" (Playback Screen > Display mode). Then you just have to long-press the area above the seekbar (Title/Artist/Album) to show tags and others details.
+First make sure that your file infos are set to "fixed at top" (Playback Screen > Display mode). Then you just have to long-press the area above the progress bar (Title/Artist/Album) to show tags and others details.
 
 * ****My non-indexed songs have no ID3 tags displayed****
 
