@@ -28,6 +28,8 @@ For example : if 10 tracks have the album tag "Sky", and 3 tracks are located in
 
 * #### Always use built-in tag reader
 
+Vanilla has its own tag reader. By default (box unchecked), it is only used for Ogg, Opus and FLAC while other formats (mp3, mp4...) are read by android tag reader. Checking this option will use Vanilla's internal tag reader for any file format.
+
 * #### Scan full filesystem (slower)
 
 By default, Vanilla's media scanner only checks files which are indexed in Android's media library. By checking this option, it will scan each and every file on the device.
