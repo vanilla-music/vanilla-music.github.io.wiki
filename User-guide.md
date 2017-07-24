@@ -1,16 +1,16 @@
 # 1. Settings
 
-## Audio
+### Audio
 
-## Playback screen
+### Playback screen
 
-## Library screen
+### Library screen
 
-## Notifications
+### Notifications
 
-## Accelerometer shake
+### Accelerometer shake
 
-## Cover art
+### Cover art
 
 * #### Load artwork from Android
 
@@ -18,9 +18,9 @@ The default Android media library automatically import embedded cover art from a
 (generally saved in /Android/data/com.android.providers.media/albumthumbs/).
 Vanilla can load these images from the system library. Check this box if you want to display album art which come from the file.
 
-## Miscellaneous features
+### Miscellaneous features
 
-## Media Library
+### Media Library
 
 * #### Group albums by folder
 If that box is checked during a library scan, tracks with the same album name will be separated in different albums according to the folders they are located in, and each album will have the exact same name. 
@@ -41,7 +41,7 @@ This will delete all entries from the internal database and recreate a fresh dat
 
 Note : interrupting the scan by canceling it while this option is activated will reset "Hours of music played so far" number in statistics. If Vanilla is killed, not only will this number be reseted, but some playlists might be erased.
 
-## About
+### About
 
 * #### Issue tracker
 
