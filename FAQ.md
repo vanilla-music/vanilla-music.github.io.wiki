@@ -1,10 +1,11 @@
 **Index** :
 
-> [Tags, cover art, track details](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#tags-track-details)
+> [Tags, cover art, track details](#tags-track-details)
 
-> [Media library, media scanner, missing tracks](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#media-library-media-scanner-missing-tracks)
+> [Media library, media scanner, missing tracks](#media-library-media-scanner-missing-tracks)
 
-> [Playlists management](https://github.com/vanilla-music/vanilla-music.github.io/wiki/FAQ/#playlists-management)
+> [Playlists management](#playlists-management)
+
 
 
 ***
