@@ -41,11 +41,12 @@ Vanilla has its own tag reader. By default (box unchecked), it is only used for 
 By default, Vanilla's media scanner only checks files which are indexed in Android's media library. By checking this option, it will scan each and every file on the device.
 It can help when Android's internal library don't update itself until a restart of the device for instance.
 
-Please note that whether the box is checked or not, only the indexed folders will be scanned.
+Note that whether the box is checked or not, only the indexed folders will be scanned.
 
 * #### Flush media database
 
 This will delete all entries from the internal database and recreate a fresh database.
+Sorting options values will also be erased for Date added and Playcount.
 
 Note : interrupting the scan by canceling it while this option is activated will reset "Hours of music played so far" number in statistics. If Vanilla is killed, not only will this number be reseted, but some playlists might be erased.
 
