@@ -24,10 +24,14 @@ You should be careful with "Never show" mode : if you remove the app from recent
 
 ### Cover art
 
+* #### Load artwork from folder
+
+Vanilla can load .jpg or .png file to display it as a cover art for an album. If there are multiple images in a folder, the priority is for images named 'cover', then 'album', and otherwise 'artwork.jpg'.
+Note that a .jpg file will always be preferred over a .png file unless the png has a name with an higher priority.
+
 * #### Load artwork from Android
 
-The default Android media library automatically import embedded cover art from audio files
-(generally saved in /Android/data/com.android.providers.media/albumthumbs/).
+The default Android media library automatically import embedded cover art from audio files (generally saved in /Android/data/com.android.providers.media/albumthumbs/).
 Vanilla can load these images from the system library. Check this box if you want to display album art which come from the file.
 
 ### Miscellaneous features
@@ -54,7 +58,7 @@ Note that whether the box is checked or not, only the indexed folders will be sc
 This will delete all entries from the internal database and recreate a fresh database.
 Sorting options values will also be erased for Date added and Playcount.
 
-Note : interrupting the scan by canceling it while this option is activated will reset "Hours of music played so far" number in statistics. If Vanilla is killed, not only will this number be reseted, but some playlists might be erased.
+Be aware that interrupting the scan by canceling it while this option is activated will reset "Hours of music played so far" number in statistics. If Vanilla is killed, not only will this number be reseted, but some playlists might be erased.
 
 ### About
 
@@ -74,7 +78,8 @@ Rather than pressing continuously those buttons to change Shuffle and Random mod
 
 * #### Long pressing Play all
 
-Long pressing Play all button may be useful to do a batch-add of tracks to queue or to playlist. You can do it in any tab (Tracks, Files, Albums..) and it can be coupled with filters --> ![screenshot_2017-07-20-14-26-40](https://user-images.githubusercontent.com/19387072/28417506-a9973f80-6d58-11e7-88a4-1c648fd00bcf.png)
+Long pressing Play all button may be useful to do a batch-add of tracks to queue or to playlist. You can do it in any tab (Tracks, Files, Albums..) and it can be coupled with filters --> ![screenshot
+2017-07-20-14-26-40](https://user-images.githubusercontent.com/19387072/28417506-a9973f80-6d58-11e7-88a4-1c648fd00bcf.png)
 
 ![28416701-65344e12-6d55-11e7-914d-1b7ef238568a](https://user-images.githubusercontent.com/19387072/28533897-0bce9c22-709f-11e7-8c5f-5a56af32e806.jpg)
 
