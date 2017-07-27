@@ -47,6 +47,24 @@ In theory, as long as new files are copied into indexed folders, Vanilla should 
 
 You can hide tracks from Vanilla Music Player by excluding folders that contain them from the scanner. You can also create a .nomedia file inside those folders to avoid the scan, but it will apply to any music player on your device.
 
+* ****Why do I have duplicate tracks?****
+
+It can happen that a single track is duplicated if you have included multiple folders to the media scanner that lead to the same content, especially in the internal 'sdcard'.
+Actually, Android OS has many symbolic links (symlink) which can be compared to "shortcuts", and their number can vary depending on the firmware version. For example, concerning the internal sdcard, all the following paths lead to the same content :
+
+> /sdcard
+
+> /mnt/sdcard
+
+> /storage/emulated/0
+
+> /storage/emulated/legacy
+
+> /storage/sdcard0
+
+If Vanilla scans /mnt/sdcard/music/song.mp3 and /storage/emulated/0/music/song.mp3, the same "song.mp3" file will be duplicated.
+So you shouldn't include more that one of these folders to avoid duplicate tracks.
+
 ## Playlists management
 
 * ****How to import playlists ?****
