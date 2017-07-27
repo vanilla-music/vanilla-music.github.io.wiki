@@ -64,7 +64,7 @@ Be aware that interrupting the scan by canceling it while this option is activat
 
 * #### Issue tracker
 
-if you encounter any problem with Vanilla music player, you can connect to Github and create an issue. To avoid duplicate issues, we highly recommend you to check the FAQ and existing issues (open and closed) first.
+if you encounter any problem with Vanilla music player, you can connect to Github and create an issue. To avoid duplicate issues, we highly recommend you to check the FAQ and existing issues (opened and closed) first.
 
 > # 2. Tips and tricks
 
