@@ -128,3 +128,9 @@ To remove a track from the queue without long pressing it, just slide left on th
 You can also perform this in a playlist while editing it.
 
 ![movegrabberdelete](https://user-images.githubusercontent.com/19387072/28682094-fa6d343e-72fb-11e7-9126-31057bf25021.jpg)
+
+* #### Quickly view an album in now playing screen
+
+If you (single) press the area above progress bar, you can view the album of the currently played track. It is a quick way to do the "More from... > Album" option.
+
+![filteralbum](https://user-images.githubusercontent.com/19387072/28683787-30a35ce4-7302-11e7-821e-d9b8c68ac34a.jpg)
