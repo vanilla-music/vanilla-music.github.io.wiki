@@ -84,7 +84,7 @@ It stops playing after the last track of the queue.
 ![repeat_active](https://user-images.githubusercontent.com/19387072/28681148-c756e0de-72f8-11e7-858f-b2987d3981bd.png)  **Repeat** : 
 The queue is repeated endlessly.
 
-![repeat_current_active](https://user-images.githubusercontent.com/19387072/28681145-c7518cec-72f8-11e7-9b80-a93cf5688cc0.png)  **Repeat current track** : 
+![repeat_current_active](https://user-images.githubusercontent.com/19387072/28682255-7941905c-72fc-11e7-91fb-fa0f04f12876.png)  **Repeat current track** : 
 The current playing track is repeated endlessly.
 
 ![stop_current_active](https://user-images.githubusercontent.com/19387072/28681142-c71c5dce-72f8-11e7-842a-280600e89c19.png)  **Stop after current track** : 
@@ -101,16 +101,16 @@ At the end of the queue, totally random tracks are added gradually from your ent
 
 Rather than pressing continuously those buttons to change Shuffle and Random modes without necessarily knowing the signification of the icons, you can long press each icon to quickly choose a specific mode :
 
-![1](https://user-images.githubusercontent.com/19387072/28534335-a1f20814-70a0-11e7-81c7-688826d664d3.jpg)
-![2](https://user-images.githubusercontent.com/19387072/28534334-a1d6ce1e-70a0-11e7-995c-ac0d1fb34a4e.jpg)
+![longpressshuffle](https://user-images.githubusercontent.com/19387072/28682017-c4e9fee6-72fb-11e7-9f3d-49b1f37f83c0.jpg)
+![longpressrepeat](https://user-images.githubusercontent.com/19387072/28682016-c4e9f0b8-72fb-11e7-9782-eb7b00e7efa2.jpg)
+
 
 
 * #### Long pressing Play all
 
-Long pressing Play all button may be useful to do a batch-add of tracks to queue or to playlist. You can do it in any tab (Tracks, Files, Albums..) and it can be coupled with filters --> ![screenshot
-2017-07-20-14-26-40](https://user-images.githubusercontent.com/19387072/28417506-a9973f80-6d58-11e7-88a4-1c648fd00bcf.png)
+Long pressing Play all button may be useful to do a batch-add of tracks to queue or to playlist. You can do it in any tab (Tracks, Files, Albums..) and it can be coupled with filters --> ![filters](https://user-images.githubusercontent.com/19387072/28417506-a9973f80-6d58-11e7-88a4-1c648fd00bcf.png)
 
-![28416701-65344e12-6d55-11e7-914d-1b7ef238568a](https://user-images.githubusercontent.com/19387072/28533897-0bce9c22-709f-11e7-8c5f-5a56af32e806.jpg)
+![playall](https://user-images.githubusercontent.com/19387072/28682060-e32836ac-72fb-11e7-803b-bfd489972569.jpg)
 
 * #### Sliding queue and controls
 
@@ -127,4 +127,4 @@ When your are in Playback screen (now playing), you can also show queue quickly 
 To remove a track from the queue without long pressing it, just slide left on the move grabber located at right.
 You can also perform this in a playlist while editing it.
 
-![movegrabberdelete](https://user-images.githubusercontent.com/19387072/28535985-9437c140-70a6-11e7-9830-3af085812a05.jpg)
+![movegrabberdelete](https://user-images.githubusercontent.com/19387072/28682094-fa6d343e-72fb-11e7-9126-31057bf25021.jpg)
