@@ -99,7 +99,7 @@ At the end of the queue, totally random tracks are added gradually from your ent
 
 * #### Long pressing Shuffle and Random buttons
 
-Rather than pressing continuously those buttons to change Shuffle and Random modes without necessarily knowing the signification of the icons, you can long press each icon to quickly choose a specific mode :
+Rather than pressing continuously those buttons to change Shuffle and Random modes, you can long press Shuffle/Random icon to quickly choose a specific mode :
 
 ![longpressshuffle](https://user-images.githubusercontent.com/19387072/28682017-c4e9fee6-72fb-11e7-9f3d-49b1f37f83c0.jpg)
 ![longpressrepeat](https://user-images.githubusercontent.com/19387072/28682016-c4e9f0b8-72fb-11e7-9782-eb7b00e7efa2.jpg)
