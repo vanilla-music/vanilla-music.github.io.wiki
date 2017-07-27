@@ -69,28 +69,28 @@ if you encounter any problem with Vanilla music player, you can connect to Githu
 
 > # 2. Shuffle and Random modes
 
-![inactive](https://user-images.githubusercontent.com/19387072/28680576-1778af68-72f7-11e7-8a58-2cc259c4ae1b.png) **No shuffle** : 
+![inactive](https://user-images.githubusercontent.com/19387072/28681036-5ee0f92c-72f8-11e7-9a0a-6c4a4e812197.png) **No shuffle** : 
 It plays the queue in the normal order.
 
-![shuffleactive](https://user-images.githubusercontent.com/19387072/28680466-b6b586f6-72f6-11e7-8d3a-9fbcac44fbfb.png)  **Shuffle tracks** :
+![shuffleactive](https://user-images.githubusercontent.com/19387072/28681144-c733db8e-72f8-11e7-9702-0f887dadbbb7.png)  **Shuffle tracks** :
  It shuffles all tracks in the queue each time you activate the option. 
 
-![shuffle_album_active](https://user-images.githubusercontent.com/19387072/28680718-799c2d6e-72f7-11e7-8b15-a17f530762bf.png)  **Shuffle albums** : 
+![shuffle_album_active](https://user-images.githubusercontent.com/19387072/28681141-c7046a84-72f8-11e7-9334-017854081625.png)  **Shuffle albums** : 
 It sorts enqueued tracks by album and shuffles them.
 
-![repeat_inactive](https://user-images.githubusercontent.com/19387072/28680714-79564df8-72f7-11e7-9182-f5468712d932.png)  **No repeat** : 
+![repeat_inactive](https://user-images.githubusercontent.com/19387072/28681147-c755c848-72f8-11e7-80a2-dc8a5164d757.png)  **No repeat** : 
 It stops playing after the last track of the queue.
 
-![repeat_active](https://user-images.githubusercontent.com/19387072/28680716-79999a4a-72f7-11e7-8571-47e545f0182f.png)  **Repeat** : 
+![repeat_active](https://user-images.githubusercontent.com/19387072/28681148-c756e0de-72f8-11e7-858f-b2987d3981bd.png)  **Repeat** : 
 The queue is repeated endlessly.
 
-![repeat_current_active](https://user-images.githubusercontent.com/19387072/28680715-796f1c52-72f7-11e7-956a-186602169721.png)  **Repeat current track** : 
+![repeat_current_active](https://user-images.githubusercontent.com/19387072/28681145-c7518cec-72f8-11e7-9b80-a93cf5688cc0.png)  **Repeat current track** : 
 The current playing track is repeated endlessly.
 
-![stop_current_active](https://user-images.githubusercontent.com/19387072/28680905-04af8446-72f8-11e7-991c-28e4831e528c.png)  **Stop after current track** : 
+![stop_current_active](https://user-images.githubusercontent.com/19387072/28681142-c71c5dce-72f8-11e7-842a-280600e89c19.png)  **Stop after current track** : 
 The current playing track is played one time.
 
-![random_active](https://user-images.githubusercontent.com/19387072/28680906-04cdbc4a-72f8-11e7-8fdf-25bea4728664.png)
+![random_active](https://user-images.githubusercontent.com/19387072/28681146-c75442b6-72f8-11e7-8199-84ebfcf567bf.png)
   **Random** : 
 At the end of the queue, totally random tracks are added gradually from your entire library.
 
