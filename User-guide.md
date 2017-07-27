@@ -1,6 +1,7 @@
 **Index**:
 1. [Settings](#1-settings)
-2. [Tips and Tricks](#2-tips-and-tricks)
+2. [Shuffle and Random modes](#2-shuffle-and-random-modes)
+3. [Tips and Tricks](#3-tips-and-tricks)
 ***
 
 
@@ -66,7 +67,34 @@ Be aware that interrupting the scan by canceling it while this option is activat
 
 if you encounter any problem with Vanilla music player, you can connect to Github and create an issue. To avoid duplicate issues, we highly recommend you to check the FAQ and existing issues (opened and closed) first.
 
-> # 2. Tips and tricks
+> # 2. Shuffle and Random modes
+
+* #### No shuffle : 
+It plays the queue in the normal order.
+
+* #### Shuffle tracks : 
+It shuffles all tracks in the queue each time you activate the option.
+
+* #### Shuffle albums : 
+It sorts enqueued tracks by album and shuffles them.
+
+* #### No repeat : 
+It stops playing after the last track of the queue.
+
+* #### Repeat : 
+The queue is repeated endlessly.
+
+* #### Repeat current track : 
+The current playing track is repeated endlessly.
+
+* #### Stop after current track : 
+The current playing track is played one time.
+
+* #### Random : 
+At the end of the queue, totally random tracks are added gradually from your entire library.
+
+
+> # 3. Tips and tricks
 
 * #### Long pressing Shuffle and Random buttons
 
