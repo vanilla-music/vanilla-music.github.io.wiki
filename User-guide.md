@@ -116,11 +116,11 @@ Long pressing Play all button may be useful to do a batch-add of tracks to queue
 
 When you are in library screen, slide a little bit the now playing bar up to show controls, and slide it more to show the entire queue :
 
-![1](https://user-images.githubusercontent.com/19387072/28533812-c9453e38-709e-11e7-9563-b02bc71a1e0c.jpg)
+![1](https://user-images.githubusercontent.com/19387072/28681657-88274398-72fa-11e7-89ef-aa0e36eb0e54.jpg)
 
 When your are in Playback screen (now playing), you can also show queue quickly by sliding controls up :
 
-![2](https://user-images.githubusercontent.com/19387072/28533813-c9755ee2-709e-11e7-81ce-7d9d1b2b72ac.jpg)
+![2](https://user-images.githubusercontent.com/19387072/28681658-8828e0f4-72fa-11e7-9f9b-ac3be5f5e135.jpg)
 
 * #### Quickly removing tracks from queue or playlist
 
