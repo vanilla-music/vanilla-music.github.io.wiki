@@ -92,7 +92,7 @@ The current playing track is played one time.
 
 ![random_active](https://user-images.githubusercontent.com/19387072/28681146-c75442b6-72f8-11e7-8199-84ebfcf567bf.png)
   **Random** : 
-At the end of the queue, totally random tracks are added gradually from your entire library.
+At the end of the queue, totally random tracks are added gradually from your entire library. Shuffle mode will logically not work while random mode is activated.
 
 
 > # 3. Tips and tricks
