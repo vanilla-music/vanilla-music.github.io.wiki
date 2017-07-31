@@ -22,7 +22,7 @@ If you can't see any ID3 tags for files excluded from the media scanner, it is l
 
 * ****Why are my ID3v2.4 tagged files not displaying any tags in Vanilla ?****
 
-This issue can happens on some devices/ROMs. Just use Vanilla's own tag reader by checking "Always use built-in tag reader" in Settings>Media library. However, ID3v2.4 tags are not supported by every softwares/hardwares in general. We therefore recommend you to convert your ID3v2.4 tags to ID3v2.3.
+This issue can happens on some devices/ROMs. Just use Vanilla's own tag reader by checking "Always use built-in tag reader" in Settings>Media library. However, ID3v2.4 tags are not always supported by every softwares/hardwares in general. We therefore recommend you to convert your ID3v2.4 tags to ID3v2.3 to avoid any future issues.
 
 * ****How to edit tags****
 
