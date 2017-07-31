@@ -20,6 +20,10 @@ First, make sure that file info is set to _fixed at top_ (Playback Screen > Disp
 
 If you can't see any ID3 tags for files excluded from the media scanner, it is likely that the encoding of your tags is involved. Make sure to convert your tags to unicode (UTF) if they are encoded in ISO-8859-1 with an appropriate software.
 
+* ****Why are my ID3v2.4 tagged files not displaying any tags in Vanilla ?****
+
+This issue can happens on some devices/ROMs. Just use Vanilla's own tag reader by checking "Always use built-in tag reader" in Settings>Media library. However, ID3v2.4 tags are not supported by every softwares/hardwares in general. We therefore recommend you to convert your ID3v2.4 tags to ID3v2.3.
+
 * ****How to edit tags****
 
 There is a plugin available for Vanilla to edit tags, you can download it either on the playstore (https://play.google.com/store/apps/details?id=com.kanedias.vanilla.audiotag) or on F-Droid (https://f-droid.org/app/com.kanedias.vanilla.audiotag).
