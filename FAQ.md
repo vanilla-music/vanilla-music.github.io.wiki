@@ -1,6 +1,6 @@
 **Index** :
 
-[Tags, cover art, track details](#tags-track-details)
+[Metadata (Tags, cover art...)](#metadata-tags-cover-art)
 
 [Media library, media scanner, missing tracks](#media-library-media-scanner-missing-tracks)
 
@@ -10,7 +10,7 @@
 
 ***
 
-## Tags, cover art, track details
+## Metadata (Tags, cover art...)
 
 * ****How to display track tags ?****
 
