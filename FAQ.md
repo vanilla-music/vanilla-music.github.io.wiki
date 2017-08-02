@@ -43,6 +43,10 @@ Otherwise, you can tag those tracks.
 The media scanner of Vanilla only handles "Included" folders. 
 You must go to Settings>Media Library, then press "Edit" in the Indexed Directories section and include every folders that contain the tracks you want to be displayed in the app (by long-pressing them). You just have to start a new scan afterward.
 
+Also, make sure that there isn't any .nomedia file alongside your missing tracks.
+
+If, despite that, some tracks are still hidden, it might be a tag issue : Vanilla ignore completely untagged files or files which only have tags unsupported by Android (e.g an .mp3 file with only ID3v1 tags will be ignore since Android only reads ID3v2).
+
 * ****How to add recently copied tracks to Vanilla ?****
 
 In theory, as long as new files are copied into indexed folders, Vanilla should add them automatically to its library. If for whatever reason it's not the case, just refresh manually the library in Settings>Media library by scanning the full filesystem (no need to flush the database).
