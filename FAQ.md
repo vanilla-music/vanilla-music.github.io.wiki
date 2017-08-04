@@ -33,7 +33,7 @@ When it is installed, longpress any song in Tracks tab, then press __Plugins__ a
 * ****Why do tracks with no album tag share the same random cover  ?****
 
 Vanilla music player put a single cover art in cache per album.  In other words if you have multiple tracks without album tag, this group of tracks will display a cover taken from one of the tracks if it exists.
-You can improve that by doing a re-scan of your library with the box "Group albums by folder" checked (Settings>Media library). Thus,  untagged files in different folders will not share the same cover art.
+You can improve that by doing a re-scan of your library with the box "Group albums by folder" checked (Settings>Media library). This way, untagged files in different folders will not share the same cover art.
 Otherwise, you can tag those tracks.
 
 ## Media library, media scanner, missing tracks
