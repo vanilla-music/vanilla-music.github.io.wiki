@@ -15,11 +15,9 @@
 
 ### Notifications
 
-* #### Notification mode
+* #### Notification visibility
 
-You can choose to never show the notification even when it's playing a track, to always show it, or to show it while a track is playing. 
-
-You should be careful with "Never show" mode : if you remove the app from recent app panel, the music will stop playing because it will kill Vanilla.
+You can choose to always show the notification even when there isn't any track playing, or to show it only while a track is playing. 
 
 ### Accelerometer shake
 
