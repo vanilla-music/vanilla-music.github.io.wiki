@@ -75,27 +75,33 @@ So you shouldn't include more that one of these folders to avoid duplicate track
 
 ## Playlists management
 
-* ****How to import playlists ?****
+* ****How to import .m3u playlists ?****
 
-Vanilla Music player automatically import playlists from Android media library. If you want to add playlists files (like m3u) to Vanilla's internal library, you should first import them into the system library.
+First you must ensure that Playlist Synchronisation isn't disabled. Then go to Settings > Playlists > Playlist Synchronisation. You can choose 'Full Synchronization' to import and export .m3u playlists or just 'Import M3U, never export' if you don't want to modify your .m3u files.
 
-* ****How to export playlists ?****
+Note that the defaut playlist path used for synchonization is '/sdcard/Playlists', but you can change it in 'Playlists' menu.
 
-Playlist export isn't supported.
+* ****How to export .m3u playlists ?****
 
-* ****How to add new created system playlists to Vanilla****
+Same steps than above. You can choose 'Full Synchronization' or 'Write M3U, never import' if you don't want to import plalists, but just create files with Vanilla.
 
-To add new playlists from the system library, make sure to do a rescan of your library and check 'Flush media database' in Settings>Media Library.
+* ****I accidentally deleted a Playlist in Vanilla, how to get it back ?****
 
-_Note : You can also create playlists with Vanilla, but you should be aware that they can't be saved and can be lost if you uninstall the app or clear data._
-_The safest way to manage playlists is to create them in the system library (it can be done with a stock music player or some apps) so that they can be imported by Vanilla and exported to a file with an external app._
+Vanilla backup deleted playlists by renaming them from .m3u to .backup. Just rename back your playlist to retrieve it.
 
-* ****Why does my playlists keep disappearing ?****
+* ****How to import Android system playlists to Vanilla ?****
 
-The deletion of entries inside playlists can happens when SD Card is unmounted while the device is turned on. Make sure to turn it off before removing your SD Card. 
+You must first backup your system playlists to .m3u to import them to Vanilla.
 
-Among your playlists, you can only restore system playlists by deleting your empty playlists and re-scan your library with "Flush media database" option activated. 
 
-If you have too much playlists to delete and your device is rooted you can go to _root/data/data/ch.blinkenlights.android.vanilla/databases/_ with a file explorer and delete _media-library.db_ file before flushing the database in Vanilla, every playlists will then reappear.
+* ****Why does tracks disappears inside my playlists ?****
 
-Please note that Vanilla's internal playlists can't be restored.
+The deletion of entries inside playlists can happens when SD Card is unmounted while the device is turned on. Every track that was on your SDCard will be deleted from Playlists because Vanilla think you have deleted them from your device.
+
+Only tracks that are still present on your internal memory won't be removed from your playlists.
+
+So make sure to turn it off before removing your SD Card.
+
+At least, if you don't want to turn off your device, be sure to deactivate Playlist Synchronization or to only choose 'Import M3U, never export' option to prevent Vanilla to overwrite your m3u files with incomplete or empty playlists.
+
+To restore your Playlists you can delete them one by one in Vanilla, they will be re-imported soon after.
