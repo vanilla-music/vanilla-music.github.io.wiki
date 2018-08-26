@@ -33,6 +33,10 @@ Note that a .jpg file will always be preferred over a .png file unless the png h
 The default Android media library automatically import embedded cover art from audio files (generally saved in /Android/data/com.android.providers.media/albumthumbs/).
 Vanilla can load these images from the system library. Check this box if you want to display album art which come from the file.
 
+* #### Load artwork from file tags
+
+Vanilla can load artwork directly from the music file's tag (e.g ID3 Tag) without going through Android media library.
+
 ### Miscellaneous features
 
 ### Media Library
