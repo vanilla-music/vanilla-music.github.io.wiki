@@ -13,6 +13,22 @@
 
 ### Library screen
 
+* #### Default action
+
+Set an action by default while touching a track.
+
+* #### Default playlist action
+
+Set an action by default while touching a track inside a playlist.
+
+* #### Scroll to track title
+
+Warp to the current playing track, album or artist (depending on which tab/library is displayed) on song change.
+
+* #### Scroll to track title in queue
+
+Warp to the current playing track in the queue on song change if the played song is outside the view. The playing track will be displayed at the top of the list.
+
 ### Notifications
 
 * #### Notification visibility
