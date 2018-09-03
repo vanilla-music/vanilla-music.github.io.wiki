@@ -11,7 +11,15 @@
 
 ### Playback screen
 
+* #### Open on startup
+
+Always open now playing screen while starting Vanilla Music or when coming back to it.
+
 ### Library screen
+
+* #### Tab order
+
+Adjust the order and visibility of library tabs
 
 * #### Default action
 
@@ -28,6 +36,10 @@ Warp to the current playing track, album or artist (depending on which tab/libra
 * #### Scroll to track title in queue
 
 Warp to the current playing track in the queue on song change if the played song is outside the view. The playing track will be displayed at the top of the list.
+
+* #### Filebrowser home
+
+Select a home directory for File tab. While navigating through your device in File tab, you can come back to your home directory by pressing the 3-dot menu > Home directory.
 
 ### Notifications
 
