@@ -33,7 +33,11 @@ Play a 'beep' song when you change track by a double click on the Pause button o
 
 * #### External output only
 
-Prevent music from being played through the internal speakers. You must plug something to your jack
+Prevent music from being played through the internal speakers. You must plug something to your jack or connect an external Bluetooth speaker to play music.
+
+* #### Pause when unplugged
+
+Pause when the headphones are unplugged. Note that if you deactivate this option, the track will continue playing through the speakers even if 'External output only' is activated.
 
 ### Playback screen
 
