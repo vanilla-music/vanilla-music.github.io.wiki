@@ -9,6 +9,20 @@
 
 ### Audio
 
+* #### Equalizer
+
+This option will use the stock equalizer from your Android device and apply sound effects to songs in Vanilla Music.
+
+* #### ReplayGain
+
+Use the 'ReplayGain' written in file tag to normalize volume of tracks.
+
+* #### Volume during notification
+
+Set the volume of the playing track while a notification play at the same time.
+
+If you tick the '_Keep playing on permanent audio focus loss_' box, the current playing track won't stop playing if another media is played on the device (a video, music from another player...). The track will be played at the playback volume chosen above.
+
 ### Playback screen
 
 * #### Open on startup
