@@ -145,7 +145,25 @@ Keep the device and screen awake when Vanilla Music is visible. The screen won't
 
 * #### Enable idle timeout
 
-Pause music playback after a set time if no actions are done in Vanilla Music during that period. Music control 
+Pause music playback after a set time if no actions are done in Vanilla Music during that period. 
+
+Timer is restarted if you exit Playback screen or the app, or if you pause/play the music. Other actions in Vanilla (shuffle/random modes, show queue...) won't affect the timer.
+
+* #### Double tap widget
+
+Open Vanilla when double-taping the 1x1 widget. Widget actions will be delayed by 400ms.
+
+* #### Use Scrobble Droid API
+
+Scrobble your playing tracks through '_Scrobble Droid_' or '_Simple Last.fm Scrobbler_' apps.
+
+* #### Emulate stock broadcasts
+
+Emulate stock android music broadcast to make Vanilla Music work with external widgets and lockscreen.
+
+* #### Enable readahead
+
+Readahead the playing track. The track won't be read 'on the fly' but fully loaded at the beginning. It may solve some audio issues due to a slow SD Card.
 
 ### Media Library
 
@@ -169,7 +187,22 @@ Note that whether the box is checked or not, only the indexed folders will be sc
 This will delete all entries from the internal database and recreate a fresh database.
 Sorting options values will also be erased for Date added and Playcount.
 
-Be aware that interrupting the scan by canceling it while this option is activated will reset "Hours of music played so far" number in statistics. If Vanilla is killed, not only will this number be reseted, but some playlists might be erased.
+Be aware that interrupting the scan by canceling it while this option is activated will reset "Hours of music played so far" number in statistics. If Vanilla is killed, not only will this number be lost, but some playlists might be erased.
+
+### Playlists
+
+* #### Automatic playlist creation
+
+Set at automatic Top playlist creation (Top 25, Top 50, Top 75 or Top 100).
+
+* #### Playlist synchronization
+
+You can choose to import and export .m3u files (full synchronization) or just to import _or _export those files.
+For further details, please go to the FAQ.
+
+* #### Synchronization folder
+
+Choose a folder from which .m3u playlists will be synced.
 
 ### About
 
