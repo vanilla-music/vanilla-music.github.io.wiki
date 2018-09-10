@@ -45,6 +45,26 @@ Pause when the headphones are unplugged. Note that if you deactivate this option
 
 Always open now playing screen while starting Vanilla Music or when coming back to it.
 
+* #### Display mode
+
+Determine where basic tag (Title/Album/Artist) should be displayed : Above the seekbar on top, at the middle of the cover or at bottom.
+
+* #### Swipe up action
+
+Associate an action with a swipe up gesture on the cover.
+
+* #### Swipe down action
+
+Associate an action with a swipe down gesture on the cover.
+
+* #### Cover tap action
+
+Associate an action with a single press on the cover.
+
+* #### Cover long press action
+
+Associate an action with a long press on the cover.
+
 ### Library screen
 
 * #### Tab order
@@ -75,9 +95,19 @@ Select a home directory for File tab. While navigating through your device in Fi
 
 * #### Notification visibility
 
-You can choose to always show the notification even when there isn't any track playing, or to show it only while a track is playing. 
+You can choose to always show the notification even when there isn't any track playing, or to show it only while a track is playing.
+
+* #### Notification action
+
+Choose an action when you tap the notification.
+
+* #### Very verbose notification
+
+Display a quick notification in the notification bar each time you change a track.
 
 ### Accelerometer shake
+
+Associate an action with device shake while a music is playing.
 
 ### Cover art
 
@@ -85,6 +115,10 @@ You can choose to always show the notification even when there isn't any track p
 
 Vanilla can load .jpg or .png file to display it as a cover art for an album. If there are multiple images in a folder, the priority is for images named 'cover', then 'album', and otherwise 'artwork.jpg'.
 Note that a .jpg file will always be preferred over a .png file unless the png has a name with an higher priority.
+
+* #### Load artwork from hidden folder
+
+Try to load artwork from '/sdcard/Music/.vanilla/ARTIST/ALBUM.jpg'.
 
 * #### Load artwork from Android
 
@@ -95,7 +129,23 @@ Vanilla can load these images from the system library. Check this box if you wan
 
 Vanilla can load artwork directly from the music file's tag (e.g ID3 Tag) without going through Android media library.
 
+* #### Show artwork on lockscreen
+
+Display the artwork of the currently playing track on the lockscreen
+
 ### Miscellaneous features
+
+* #### Disable lockscreen
+
+Disable the lockscreen when playback screen or library screen are displayed. Power button will directly open Vanilla Music instead of the lockscreen.
+
+* #### Keep screen on
+
+Keep the device and screen awake when Vanilla Music is visible. The screen won't be dimmed or off even if a timer is set in Android.
+
+* #### Enable idle timeout
+
+Pause music playback after a set time if no actions are done in Vanilla Music during that period. Music control 
 
 ### Media Library
 
