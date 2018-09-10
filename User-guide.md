@@ -23,6 +23,18 @@ Set the volume of the playing track while a notification play at the same time.
 
 If you tick the '_Keep playing on permanent audio focus loss_' box, the current playing track won't stop playing if another media is played on the device (a video, music from another player...). The track will be played at the playback volume chosen above.
 
+* #### Headset/Bluetooth controls
+
+Allow you to display basic controls on your lockscreen (Previous - Play/Pause - Next), but also to respond to headset and Bluetooth devices buttons.
+
+* #### Headset control beep
+
+Play a 'beep' song when you change track by a double click on the Pause button of your headset.
+
+* #### External output only
+
+Prevent music from being played through the internal speakers. You must plug something to your jack
+
 ### Playback screen
 
 * #### Open on startup
